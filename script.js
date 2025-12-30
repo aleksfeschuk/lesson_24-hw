@@ -10,7 +10,7 @@ items.forEach((item) => {
 
 // task 2
 
-document.addEventListener('DOMContentLoaded', () => {
+window.addEventListener('load', () => {
     document.body.classList.add('loaded');
 })
 
@@ -21,13 +21,17 @@ const header = document.querySelector('.header');
 const main = document.querySelector('.main');
 const footer = document.querySelector('.footer');
 
-header.addEventListener('mouseenter', () => {
-    footer.style.backgroundColor = 'red';
-});
 
-header.addEventListener('mouseleave', () => {
-    footer.style.backgroundColor = '';
-})
+if (header && footer) {
+    header.addEventListener('mouseenter', () => {
+        footer.style.backgroundColor = 'red';
+    });
+
+    header.addEventListener('mouseleave', () => {
+        footer.style.backgroundColor = '';
+    })
+}
+
 
 //task 4
 
